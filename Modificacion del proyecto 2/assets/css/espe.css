@@ -105,6 +105,37 @@
 .acciones-esp { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-3); }
 .btn-ctn-tema { --b-color: var(--esp-fuerte); --b-texto: var(--esp-fuerte); --b-fondo-hover: var(--esp-fuerte); --b-texto-hover: #fff; }
 
+/* Logros de Informática */
+.logros-info { margin-top: var(--sp-6); }
+.logros-info:focus-visible { outline: 2px solid var(--esp-fuerte); outline-offset: 4px; box-shadow: none; }
+.logros-info > h4 {
+  margin: 0 0 var(--sp-3);
+  font-size: 1.25rem; font-weight: 700; letter-spacing: .5px;
+  text-transform: uppercase; color: var(--esp-fuerte);
+}
+.logro-cafi {
+  display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  overflow: hidden; border: 1px solid var(--ctn-borde);
+  border-radius: var(--radio-tarjeta); background: var(--ctn-crema);
+}
+.logro-cafi img {
+  display: block; width: 100%; height: auto; aspect-ratio: 3 / 2;
+  object-fit: cover; object-position: center 68%;
+}
+.logro-cafi-contenido { align-self: center; padding: clamp(1.25rem, 3vw, var(--sp-5)); }
+.logro-cafi h5 { margin: 0 0 var(--sp-2); font-size: var(--titulo-2); color: var(--esp-fuerte); }
+.logro-cafi p { max-width: 28ch; margin: 0 0 var(--sp-2); color: var(--ctn-texto-suave); }
+.logro-cafi a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--esp-fuerte); font-weight: 700;
+  text-decoration-thickness: 1px; text-underline-offset: .2em;
+}
+.logro-cafi a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 767.98px) {
+  .logros-info { margin-top: var(--sp-5); }
+  .logro-cafi { grid-template-columns: minmax(0, 1fr); }
+}
+
 
 /* ==========================================================================
    5. VENTANAS: COORDINADOR Y FORMULARIOS
