@@ -228,7 +228,7 @@ html:has(body.modal-open) { overflow: hidden; scrollbar-gutter: auto; }
 /* Divisorias finas entre las opciones del desplegable */
 .ctn-nav .dropdown-menu li + li { border-top: 2px solid #412d27; }
 
-/* Opción deshabilitada (Clubes): apagada, en cursiva y sin reacción al mouse */
+/* Opción deshabilitada (Normas de Convivencia): apagada, en cursiva y sin reacción al mouse */
 .ctn-nav .dropdown-item.disabled { color: rgb(255, 255, 255, .4); font-weight: 400; background: transparent; }
 
 /* "Admisión": botón destacado dentro del menú */
