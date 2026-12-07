@@ -286,7 +286,10 @@ html:has(body.modal-open) { overflow: hidden; scrollbar-gutter: auto; }
   padding: var(--sp-6) 0;
   color: #fff;
   text-align: center;
-  background: var(--ctn-marron-oscuro) url(../images/headers/tajy.jpg) center / cover no-repeat;
+  background: var(--ctn-marron-oscuro) url(../images/headers/tajy-1920.webp) center / cover no-repeat;
+}
+@media (max-width: 768px) {                        /* celulares: versión más liviana de la misma foto */
+  .hero { background-image: url(../images/headers/tajy-1600.webp); }
 }
 .hero::before {                                    /* velo oscuro para que el texto se lea */
   content: "";
